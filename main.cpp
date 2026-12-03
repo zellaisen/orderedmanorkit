@@ -25,16 +25,37 @@ void is_even() {
     (void)even;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
 extern "C" int eager_ripple();
-extern "C" void hidden_quartz();
-extern "C" void eager_bridge();
+extern "C" void gentle_boulder();
+extern "C" void calm_hollow();
+extern "C" void silver_compass();
+extern "C" void bright_kite();
 
 int main() {
     bit_flip();
     half_value();
     absolute_diff();
     is_even();
-    hidden_quartz();
-    eager_bridge();
+    divisor_count();
+    cube_value();
+    gentle_boulder();
+    calm_hollow();
+    silver_compass();
+    bright_kite();
     return eager_ripple();
 }
