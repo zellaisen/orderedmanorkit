@@ -40,11 +40,23 @@ void cube_value() {
     (void)cube;
 }
 
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
 extern "C" int eager_ripple();
-extern "C" void gentle_boulder();
-extern "C" void calm_hollow();
-extern "C" void silver_compass();
-extern "C" void bright_kite();
+extern "C" void quiet_harbor();
+extern "C" void cobalt_willow();
 
 int main() {
     bit_flip();
@@ -53,9 +65,9 @@ int main() {
     is_even();
     divisor_count();
     cube_value();
-    gentle_boulder();
-    calm_hollow();
-    silver_compass();
-    bright_kite();
+    sum_evens();
+    average_values();
+    quiet_harbor();
+    cobalt_willow();
     return eager_ripple();
 }
